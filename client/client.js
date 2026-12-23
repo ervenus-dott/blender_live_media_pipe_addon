@@ -123,6 +123,13 @@ async function predictWebcam(time) {
       });
       drawLandmarks(canvasCtx, landmarks, { color: "#FF0000", lineWidth: 2 });
     }
+    fetch('/pose', {
+      headers: {
+        "Content-Type":'application/json'
+      },
+      method: 'POST',
+      body: JSON.stringify(results.landmarks[0].map(landmarkToVec3))
+    })
   }
   canvasCtx.restore();
 

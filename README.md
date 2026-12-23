@@ -8,3 +8,9 @@ We were last working on the blender manifest toml and the init.py and referencin
 
 Here is the link for the documentation that showed the basic addon structure:
 https://docs.blender.org/manual/en/latest/advanced/scripting/addon_tutorial.html
+
+Here is useful documentation on JSON integration with python:
+https://docs.python.org/3.13/library/json.html
+
+An example on how to handle the post request that our client can send
+https://gist.github.com/scimad/ae0196afc0bade2ae39d604225084507#file-server-py-L12-L37
