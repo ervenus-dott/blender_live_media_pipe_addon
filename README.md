@@ -14,3 +14,6 @@ https://docs.python.org/3.13/library/json.html
 
 An example on how to handle the post request that our client can send
 https://gist.github.com/scimad/ae0196afc0bade2ae39d604225084507#file-server-py-L12-L37
+
+We worked on setting up ui elements to record keyframes but it's still WIP in init_py
+Reference https://www.strayspark.studio/blog/blender-addon-development-beginner-guide-2026 for further assistance
